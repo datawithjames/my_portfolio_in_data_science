@@ -45,6 +45,6 @@ This project was done to strengthen my skills in working with real-world API dat
 You can view the final cleaned DataFrame or saved `.csv` file for downstream analysis or visualization.
 
 ## 🙋🏽 Author
-**Nguyen Anne**  
-Affiliate Marketer & Data Enthusiast  
+**James Herbert**  
+ Data Enthusiast/Data Science Learner  
 Building remote work skills in data cleaning and analysis.
