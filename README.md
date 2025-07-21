@@ -1,54 +1,53 @@
-# Car Price Prediction
+🩺 Medical Sales Data Analysis (April - June 2025)
 
-This project uses various machine learning regression models to predict car prices based on multiple features.
-
-## Dataset
-
-- Source: `CarPrice_Assignment.csv`
-
-## Features Used
-
-- horsepower, fueltype, doornumber, carbody, drivewheel, enginelocation, wheelbase, carlength, carwidth, carheight, enginetype, cylindernumber, enginesize, fuelsystem, peakrpm
-
-## Models Evaluated
-
-- Linear Regression
-- Ridge Regression
-- Lasso Regression
-- ElasticNet
-- Decision Tree
-- Random Forest
-- Support Vector Regression
-- K-Nearest Neighbors
-- XGBoost
-- LightGBM
-- CatBoost
-
-## Evaluation Metrics
-
-- Mean Squared Error (MSE)
-- R² Score
-
-## Setup
-
-1. Install requirements:
-    ```
-    pip install -r requirements.txt
-    ```
-
-2. Run the script:
-    ```
-    python car_price_prediction.py
-    ```
+This project analyzes medical product sales over a 3-month period (April to June 2025) to gain insights into revenue trends, product performance, and top client contributions.
 
 ---
 
-## Output Sample
-
-| Model            | MSE     | R² Score |
-|------------------|---------|----------|
-| RandomForest     | 12345.6 | 0.9123   |
-| LinearRegression | 14567.8 | 0.8811   |
-| ...              | ...     | ...      |
+## 📁 Dataset
+- **File Name:** `medical_sales_data_apr_jun_2025.csv`
+- **Period Covered:** April to June 2025
+- **Columns Include:**
+  - `Date`
+  - `Product_Name`
+  - `Client_Name`
+  - `Units_Sold`
+  - `Revenue`
 
 ---
+
+## 📊 Key Analysis Performed
+- 🗓️ **Monthly Revenue & Units Sold**
+- 💊 **Top Products** by:
+  - Total Revenue
+  - Units Sold
+- 🏥 **Top 10 Clients** by Revenue
+- 📆 Time-based sales performance using `Month` feature
+
+---
+
+## 📈 Visualizations
+- Bar plot of **monthly revenue**
+- Top products by **revenue** and **units sold**
+- Horizontal bar chart of **top clients**
+
+---
+
+## 🛠️ Tools Used
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+
+---
+
+## 🚀 How to Run
+1. Clone or download this repository
+2. Open the `.ipynb` notebook using Jupyter
+3. Make sure the CSV file is in the same directory
+4. Run the cells step by step to see the output and visualizations
+
+---
+
+## 👤 Author
+**James Herbert**  

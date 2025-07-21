@@ -1,0 +1,301 @@
+Date,Product_Name,Client_Name,Region,Units_Sold,Unit_Price,Revenue,Sales_Rep,Month
+2025-04-01,PUDKIT,St_Gerald_Hosp,Northern - Kaduna,29,500,14500,James,2025-04
+2025-04-01,Batina IV,Speak Rx,Northern - Kaduna,16,2500,40000,James,2025-04
+2025-04-01,Zocip,Metro Rx,Northern - Kaduna,12,1000,12000,James,2025-04
+2025-04-02,Dizith,Speak Rx,Northern - Kaduna,7,2000,14000,James,2025-04
+2025-04-02,Dizith,Jerusave Rx,Northern - Kaduna,48,2000,96000,James,2025-04
+2025-04-02,Zoflam,GGH_Kawo,Northern - Kaduna,17,1500,25500,James,2025-04
+2025-04-02,Dizith,Andy Rx,Northern - Kaduna,12,2000,24000,James,2025-04
+2025-04-03,Zocip,Oxford_Hosp,Northern - Kaduna,43,1000,43000,James,2025-04
+2025-04-03,ZOFURO,St_Gerald_Hosp,Northern - Kaduna,10,5000,50000,James,2025-04
+2025-04-04,Batina IV,Oxford_Hosp,Northern - Kaduna,41,2500,102500,James,2025-04
+2025-04-04,ZOFURO,GGH_Kakuri,Northern - Kaduna,43,5000,215000,James,2025-04
+2025-04-05,Zoflam,Jerusave Rx,Northern - Kaduna,48,1500,72000,James,2025-04
+2025-04-06,Dizith,GGH_Zaria,Northern - Kaduna,38,2000,76000,James,2025-04
+2025-04-06,Zocip,GGH_Kawo,Northern - Kaduna,19,1000,19000,James,2025-04
+2025-04-07,Zoflam,Andy Rx,Northern - Kaduna,33,1500,49500,James,2025-04
+2025-04-08,ZOFURO,GGH_Kawo,Northern - Kaduna,16,5000,80000,James,2025-04
+2025-04-08,Zocip,Metro Rx,Northern - Kaduna,10,1000,10000,James,2025-04
+2025-04-09,Dizith,Lauham Rx,Northern - Kaduna,42,2000,84000,James,2025-04
+2025-04-09,ZOFURO,GGH_Kawo,Northern - Kaduna,22,5000,110000,James,2025-04
+2025-04-09,Zoflam,Lauham Rx,Northern - Kaduna,21,1500,31500,James,2025-04
+2025-04-09,ZOFURO,Padancy Rx,Northern - Kaduna,50,5000,250000,James,2025-04
+2025-04-10,Batina Tabs,Lauham Rx,Northern - Kaduna,45,3000,135000,James,2025-04
+2025-04-10,ZOFURO,Jerusave Rx,Northern - Kaduna,34,5000,170000,James,2025-04
+2025-04-10,Batina IV,St_Gerald_Hosp,Northern - Kaduna,33,2500,82500,James,2025-04
+2025-04-10,Batina Tabs,GGH_Kawo,Northern - Kaduna,8,3000,24000,James,2025-04
+2025-04-10,PUDKIT,Speak Rx,Northern - Kaduna,50,500,25000,James,2025-04
+2025-04-11,Zoflam,Jerusave Rx,Northern - Kaduna,15,1500,22500,James,2025-04
+2025-04-12,ZOFURO,Metro Rx,Northern - Kaduna,46,5000,230000,James,2025-04
+2025-04-12,PUDKIT,Speak Rx,Northern - Kaduna,48,500,24000,James,2025-04
+2025-04-12,Zocip,Oxford_Hosp,Northern - Kaduna,46,1000,46000,James,2025-04
+2025-04-12,Zocip,Oxford_Hosp,Northern - Kaduna,10,1000,10000,James,2025-04
+2025-04-13,PUDKIT,GGH_Kakuri,Northern - Kaduna,47,500,23500,James,2025-04
+2025-04-13,Zoflam,GGH_Mando,Northern - Kaduna,14,1500,21000,James,2025-04
+2025-04-14,ZOFURO,Retnal Rx,Northern - Kaduna,33,5000,165000,James,2025-04
+2025-04-14,Batina Tabs,GGH_Kawo,Northern - Kaduna,19,3000,57000,James,2025-04
+2025-04-14,Batina Tabs,Metro Rx,Northern - Kaduna,19,3000,57000,James,2025-04
+2025-04-14,Batina Tabs,GGH_Kakuri,Northern - Kaduna,25,3000,75000,James,2025-04
+2025-04-15,ZOFURO,GGH_Kachia,Northern - Kaduna,6,5000,30000,James,2025-04
+2025-04-15,Batina IV,Lauham Rx,Northern - Kaduna,20,2500,50000,James,2025-04
+2025-04-15,Zocip,GGH_Zaria,Northern - Kaduna,35,1000,35000,James,2025-04
+2025-04-15,Dizith,St_Gerald_Hosp,Northern - Kaduna,35,2000,70000,James,2025-04
+2025-04-15,Zoflam,Andy Rx,Northern - Kaduna,21,1500,31500,James,2025-04
+2025-04-16,Dizith,Metro Rx,Northern - Kaduna,46,2000,92000,James,2025-04
+2025-04-16,ZOFURO,GGH_Mando,Northern - Kaduna,12,5000,60000,James,2025-04
+2025-04-16,Batina Tabs,GGH_Zaria,Northern - Kaduna,21,3000,63000,James,2025-04
+2025-04-16,PUDKIT,GGH_Kafachan,Northern - Kaduna,9,500,4500,James,2025-04
+2025-04-16,Zocip,Speak Rx,Northern - Kaduna,36,1000,36000,James,2025-04
+2025-04-16,Batina IV,Vicnam Rx,Northern - Kaduna,15,2500,37500,James,2025-04
+2025-04-16,Batina Tabs,GGH_Kawo,Northern - Kaduna,42,3000,126000,James,2025-04
+2025-04-17,Dizith,GGH_Sabo,Northern - Kaduna,34,2000,68000,James,2025-04
+2025-04-18,Dizith,Speak Rx,Northern - Kaduna,9,2000,18000,James,2025-04
+2025-04-18,Zoflam,GGH_Mando,Northern - Kaduna,32,1500,48000,James,2025-04
+2025-04-19,Dizith,GGH_Kachia,Northern - Kaduna,21,2000,42000,James,2025-04
+2025-04-19,Zocip,GGH_Kawo,Northern - Kaduna,20,1000,20000,James,2025-04
+2025-04-19,Zocip,GGH_Sabo,Northern - Kaduna,32,1000,32000,James,2025-04
+2025-04-19,Zoflam,Harmony_Hosp,Northern - Kaduna,45,1500,67500,James,2025-04
+2025-04-19,ZOFURO,Godknows Rx,Northern - Kaduna,42,5000,210000,James,2025-04
+2025-04-19,Dizith,Jerusave Rx,Northern - Kaduna,25,2000,50000,James,2025-04
+2025-04-19,Dizith,Retnal Rx,Northern - Kaduna,23,2000,46000,James,2025-04
+2025-04-19,Dizith,Aslad Rx,Northern - Kaduna,41,2000,82000,James,2025-04
+2025-04-19,Zoflam,GGH_Kakuri,Northern - Kaduna,13,1500,19500,James,2025-04
+2025-04-20,Batina Tabs,GGH_Zaria,Northern - Kaduna,42,3000,126000,James,2025-04
+2025-04-21,Dizith,Lauham Rx,Northern - Kaduna,28,2000,56000,James,2025-04
+2025-04-21,Dizith,GGH_Kawo,Northern - Kaduna,30,2000,60000,James,2025-04
+2025-04-22,Batina IV,Aslad Rx,Northern - Kaduna,46,2500,115000,James,2025-04
+2025-04-22,Batina Tabs,Oxford_Hosp,Northern - Kaduna,12,3000,36000,James,2025-04
+2025-04-22,Zocip,Oxford_Hosp,Northern - Kaduna,11,1000,11000,James,2025-04
+2025-04-22,Zocip,GGH_Kachia,Northern - Kaduna,20,1000,20000,James,2025-04
+2025-04-24,Batina IV,Jerusave Rx,Northern - Kaduna,22,2500,55000,James,2025-04
+2025-04-24,Zoflam,GGH_Mando,Northern - Kaduna,5,1500,7500,James,2025-04
+2025-04-24,Batina IV,GGH_Kachia,Northern - Kaduna,8,2500,20000,James,2025-04
+2025-04-24,Zocip,GGH_Kachia,Northern - Kaduna,47,1000,47000,James,2025-04
+2025-04-25,PUDKIT,GGH_Zaria,Northern - Kaduna,46,500,23000,James,2025-04
+2025-04-25,Batina IV,Vicnam Rx,Northern - Kaduna,33,2500,82500,James,2025-04
+2025-04-25,PUDKIT,Aslad Rx,Northern - Kaduna,6,500,3000,James,2025-04
+2025-04-25,Batina Tabs,Metro Rx,Northern - Kaduna,39,3000,117000,James,2025-04
+2025-04-26,PUDKIT,Retnal Rx,Northern - Kaduna,37,500,18500,James,2025-04
+2025-04-26,Batina IV,Harmony_Hosp,Northern - Kaduna,42,2500,105000,James,2025-04
+2025-04-27,Zoflam,Aslad Rx,Northern - Kaduna,25,1500,37500,James,2025-04
+2025-04-27,Batina IV,Godknows Rx,Northern - Kaduna,42,2500,105000,James,2025-04
+2025-04-28,PUDKIT,Andy Rx,Northern - Kaduna,13,500,6500,James,2025-04
+2025-04-28,Batina Tabs,Speak Rx,Northern - Kaduna,40,3000,120000,James,2025-04
+2025-04-28,Batina Tabs,GGH_Kafachan,Northern - Kaduna,25,3000,75000,James,2025-04
+2025-04-28,Batina IV,Speak Rx,Northern - Kaduna,16,2500,40000,James,2025-04
+2025-04-29,Dizith,GGH_Sabo,Northern - Kaduna,14,2000,28000,James,2025-04
+2025-04-29,Zoflam,Metro Rx,Northern - Kaduna,35,1500,52500,James,2025-04
+2025-04-30,PUDKIT,Harmony_Hosp,Northern - Kaduna,34,500,17000,James,2025-04
+2025-04-30,Dizith,GGH_Kakuri,Northern - Kaduna,12,2000,24000,James,2025-04
+2025-04-30,Zoflam,Speak Rx,Northern - Kaduna,20,1500,30000,James,2025-04
+2025-04-30,Zoflam,Metro Rx,Northern - Kaduna,37,1500,55500,James,2025-04
+2025-04-30,Zoflam,GGH_Mando,Northern - Kaduna,18,1500,27000,James,2025-04
+2025-04-30,Dizith,GGH_Sabo,Northern - Kaduna,12,2000,24000,James,2025-04
+2025-05-01,Batina Tabs,Oxford_Hosp,Northern - Kaduna,24,3000,72000,James,2025-05
+2025-05-01,Batina IV,Vicnam Rx,Northern - Kaduna,29,2500,72500,James,2025-05
+2025-05-01,Dizith,Lauham Rx,Northern - Kaduna,8,2000,16000,James,2025-05
+2025-05-01,ZOFURO,St_Gerald_Hosp,Northern - Kaduna,28,5000,140000,James,2025-05
+2025-05-01,Batina Tabs,GGH_Sabo,Northern - Kaduna,48,3000,144000,James,2025-05
+2025-05-02,Zoflam,Oxford_Hosp,Northern - Kaduna,26,1500,39000,James,2025-05
+2025-05-02,Zocip,St_Gerald_Hosp,Northern - Kaduna,31,1000,31000,James,2025-05
+2025-05-02,Dizith,GGH_Zaria,Northern - Kaduna,18,2000,36000,James,2025-05
+2025-05-02,Dizith,Andy Rx,Northern - Kaduna,19,2000,38000,James,2025-05
+2025-05-02,Zocip,Godknows Rx,Northern - Kaduna,5,1000,5000,James,2025-05
+2025-05-03,Zoflam,GGH_Kakuri,Northern - Kaduna,15,1500,22500,James,2025-05
+2025-05-03,Batina IV,GGH_Kafachan,Northern - Kaduna,17,2500,42500,James,2025-05
+2025-05-03,PUDKIT,GGH_Kafachan,Northern - Kaduna,19,500,9500,James,2025-05
+2025-05-03,PUDKIT,Andy Rx,Northern - Kaduna,11,500,5500,James,2025-05
+2025-05-03,ZOFURO,Andy Rx,Northern - Kaduna,24,5000,120000,James,2025-05
+2025-05-04,Zoflam,Godknows Rx,Northern - Kaduna,9,1500,13500,James,2025-05
+2025-05-04,PUDKIT,GGH_Zaria,Northern - Kaduna,14,500,7000,James,2025-05
+2025-05-04,Batina Tabs,Aslad Rx,Northern - Kaduna,48,3000,144000,James,2025-05
+2025-05-04,ZOFURO,Oxford_Hosp,Northern - Kaduna,10,5000,50000,James,2025-05
+2025-05-05,Dizith,Retnal Rx,Northern - Kaduna,31,2000,62000,James,2025-05
+2025-05-05,Zocip,Padancy Rx,Northern - Kaduna,20,1000,20000,James,2025-05
+2025-05-05,PUDKIT,Vicnam Rx,Northern - Kaduna,36,500,18000,James,2025-05
+2025-05-06,ZOFURO,Lauham Rx,Northern - Kaduna,42,5000,210000,James,2025-05
+2025-05-06,Zoflam,Harmony_Hosp,Northern - Kaduna,23,1500,34500,James,2025-05
+2025-05-08,Zoflam,GGH_Mando,Northern - Kaduna,38,1500,57000,James,2025-05
+2025-05-08,PUDKIT,Andy Rx,Northern - Kaduna,26,500,13000,James,2025-05
+2025-05-08,Zocip,Godknows Rx,Northern - Kaduna,28,1000,28000,James,2025-05
+2025-05-08,PUDKIT,Oxford_Hosp,Northern - Kaduna,40,500,20000,James,2025-05
+2025-05-08,PUDKIT,Andy Rx,Northern - Kaduna,10,500,5000,James,2025-05
+2025-05-08,Batina Tabs,St_Gerald_Hosp,Northern - Kaduna,5,3000,15000,James,2025-05
+2025-05-08,PUDKIT,Padancy Rx,Northern - Kaduna,21,500,10500,James,2025-05
+2025-05-09,Zocip,Lauham Rx,Northern - Kaduna,12,1000,12000,James,2025-05
+2025-05-09,PUDKIT,Lauham Rx,Northern - Kaduna,38,500,19000,James,2025-05
+2025-05-09,Zoflam,GGH_Kawo,Northern - Kaduna,38,1500,57000,James,2025-05
+2025-05-09,Zocip,Andy Rx,Northern - Kaduna,34,1000,34000,James,2025-05
+2025-05-09,PUDKIT,Vicnam Rx,Northern - Kaduna,5,500,2500,James,2025-05
+2025-05-09,PUDKIT,Retnal Rx,Northern - Kaduna,30,500,15000,James,2025-05
+2025-05-10,Batina Tabs,GGH_Mando,Northern - Kaduna,18,3000,54000,James,2025-05
+2025-05-10,Batina IV,GGH_Zaria,Northern - Kaduna,5,2500,12500,James,2025-05
+2025-05-10,ZOFURO,Retnal Rx,Northern - Kaduna,37,5000,185000,James,2025-05
+2025-05-11,Zocip,Speak Rx,Northern - Kaduna,24,1000,24000,James,2025-05
+2025-05-11,Dizith,Padancy Rx,Northern - Kaduna,7,2000,14000,James,2025-05
+2025-05-12,Zoflam,Aslad Rx,Northern - Kaduna,42,1500,63000,James,2025-05
+2025-05-12,PUDKIT,Vicnam Rx,Northern - Kaduna,12,500,6000,James,2025-05
+2025-05-12,Batina Tabs,Aslad Rx,Northern - Kaduna,6,3000,18000,James,2025-05
+2025-05-12,PUDKIT,Harmony_Hosp,Northern - Kaduna,39,500,19500,James,2025-05
+2025-05-13,Batina IV,Jerusave Rx,Northern - Kaduna,7,2500,17500,James,2025-05
+2025-05-13,Batina IV,Speak Rx,Northern - Kaduna,6,2500,15000,James,2025-05
+2025-05-14,Zocip,Harmony_Hosp,Northern - Kaduna,18,1000,18000,James,2025-05
+2025-05-14,Dizith,GGH_Kakuri,Northern - Kaduna,43,2000,86000,James,2025-05
+2025-05-14,Dizith,GGH_Kawo,Northern - Kaduna,32,2000,64000,James,2025-05
+2025-05-14,Batina IV,Godknows Rx,Northern - Kaduna,6,2500,15000,James,2025-05
+2025-05-15,Batina IV,Padancy Rx,Northern - Kaduna,40,2500,100000,James,2025-05
+2025-05-15,PUDKIT,Jerusave Rx,Northern - Kaduna,41,500,20500,James,2025-05
+2025-05-15,PUDKIT,Vicnam Rx,Northern - Kaduna,10,500,5000,James,2025-05
+2025-05-16,Dizith,Godknows Rx,Northern - Kaduna,44,2000,88000,James,2025-05
+2025-05-16,Batina IV,GGH_Kafachan,Northern - Kaduna,12,2500,30000,James,2025-05
+2025-05-16,Batina IV,Speak Rx,Northern - Kaduna,14,2500,35000,James,2025-05
+2025-05-17,Zoflam,GGH_Kakuri,Northern - Kaduna,35,1500,52500,James,2025-05
+2025-05-17,Batina IV,GGH_Zaria,Northern - Kaduna,43,2500,107500,James,2025-05
+2025-05-17,Batina Tabs,Vicnam Rx,Northern - Kaduna,8,3000,24000,James,2025-05
+2025-05-17,Zoflam,GGH_Kafachan,Northern - Kaduna,27,1500,40500,James,2025-05
+2025-05-18,PUDKIT,Lauham Rx,Northern - Kaduna,26,500,13000,James,2025-05
+2025-05-18,Zocip,Metro Rx,Northern - Kaduna,17,1000,17000,James,2025-05
+2025-05-19,Batina IV,GGH_Zaria,Northern - Kaduna,15,2500,37500,James,2025-05
+2025-05-19,ZOFURO,Aslad Rx,Northern - Kaduna,41,5000,205000,James,2025-05
+2025-05-19,Zoflam,Jerusave Rx,Northern - Kaduna,42,1500,63000,James,2025-05
+2025-05-19,Dizith,Retnal Rx,Northern - Kaduna,45,2000,90000,James,2025-05
+2025-05-21,PUDKIT,Vicnam Rx,Northern - Kaduna,11,500,5500,James,2025-05
+2025-05-21,Dizith,GGH_Kafachan,Northern - Kaduna,8,2000,16000,James,2025-05
+2025-05-21,Zoflam,Retnal Rx,Northern - Kaduna,27,1500,40500,James,2025-05
+2025-05-21,Zoflam,Speak Rx,Northern - Kaduna,5,1500,7500,James,2025-05
+2025-05-22,Zocip,Retnal Rx,Northern - Kaduna,38,1000,38000,James,2025-05
+2025-05-22,Dizith,Aslad Rx,Northern - Kaduna,10,2000,20000,James,2025-05
+2025-05-22,Zoflam,GGH_Sabo,Northern - Kaduna,13,1500,19500,James,2025-05
+2025-05-22,PUDKIT,Jerusave Rx,Northern - Kaduna,38,500,19000,James,2025-05
+2025-05-22,Zocip,Jerusave Rx,Northern - Kaduna,20,1000,20000,James,2025-05
+2025-05-22,Dizith,Andy Rx,Northern - Kaduna,33,2000,66000,James,2025-05
+2025-05-22,Zoflam,GGH_Kafachan,Northern - Kaduna,42,1500,63000,James,2025-05
+2025-05-22,Zoflam,Oxford_Hosp,Northern - Kaduna,32,1500,48000,James,2025-05
+2025-05-23,Zocip,GGH_Mando,Northern - Kaduna,49,1000,49000,James,2025-05
+2025-05-23,Zocip,Godknows Rx,Northern - Kaduna,41,1000,41000,James,2025-05
+2025-05-23,Dizith,GGH_Kawo,Northern - Kaduna,23,2000,46000,James,2025-05
+2025-05-24,Batina Tabs,GGH_Kachia,Northern - Kaduna,18,3000,54000,James,2025-05
+2025-05-24,ZOFURO,Retnal Rx,Northern - Kaduna,29,5000,145000,James,2025-05
+2025-05-25,Batina IV,Harmony_Hosp,Northern - Kaduna,15,2500,37500,James,2025-05
+2025-05-25,PUDKIT,GGH_Zaria,Northern - Kaduna,30,500,15000,James,2025-05
+2025-05-25,Zocip,St_Gerald_Hosp,Northern - Kaduna,24,1000,24000,James,2025-05
+2025-05-25,Batina IV,Speak Rx,Northern - Kaduna,40,2500,100000,James,2025-05
+2025-05-25,Dizith,GGH_Kafachan,Northern - Kaduna,38,2000,76000,James,2025-05
+2025-05-27,Batina Tabs,Speak Rx,Northern - Kaduna,49,3000,147000,James,2025-05
+2025-05-27,Zoflam,Jerusave Rx,Northern - Kaduna,23,1500,34500,James,2025-05
+2025-05-27,Zocip,Aslad Rx,Northern - Kaduna,5,1000,5000,James,2025-05
+2025-05-27,Zoflam,GGH_Kachia,Northern - Kaduna,41,1500,61500,James,2025-05
+2025-05-28,Zoflam,Speak Rx,Northern - Kaduna,45,1500,67500,James,2025-05
+2025-05-28,Batina IV,Vicnam Rx,Northern - Kaduna,25,2500,62500,James,2025-05
+2025-05-29,Batina IV,Vicnam Rx,Northern - Kaduna,6,2500,15000,James,2025-05
+2025-05-29,Zocip,Jerusave Rx,Northern - Kaduna,32,1000,32000,James,2025-05
+2025-05-29,Batina IV,GGH_Kafachan,Northern - Kaduna,12,2500,30000,James,2025-05
+2025-05-30,ZOFURO,GGH_Kakuri,Northern - Kaduna,6,5000,30000,James,2025-05
+2025-05-30,PUDKIT,Aslad Rx,Northern - Kaduna,10,500,5000,James,2025-05
+2025-05-30,Zocip,GGH_Sabo,Northern - Kaduna,38,1000,38000,James,2025-05
+2025-05-30,PUDKIT,Padancy Rx,Northern - Kaduna,41,500,20500,James,2025-05
+2025-05-30,Zoflam,Speak Rx,Northern - Kaduna,7,1500,10500,James,2025-05
+2025-05-30,Zoflam,Metro Rx,Northern - Kaduna,49,1500,73500,James,2025-05
+2025-05-30,PUDKIT,Padancy Rx,Northern - Kaduna,42,500,21000,James,2025-05
+2025-05-30,Batina Tabs,Metro Rx,Northern - Kaduna,46,3000,138000,James,2025-05
+2025-05-30,PUDKIT,GGH_Sabo,Northern - Kaduna,41,500,20500,James,2025-05
+2025-05-31,Zoflam,Jerusave Rx,Northern - Kaduna,34,1500,51000,James,2025-05
+2025-05-31,Dizith,Harmony_Hosp,Northern - Kaduna,20,2000,40000,James,2025-05
+2025-06-01,Zocip,Metro Rx,Northern - Kaduna,47,1000,47000,James,2025-06
+2025-06-01,Zoflam,GGH_Kafachan,Northern - Kaduna,24,1500,36000,James,2025-06
+2025-06-01,Zocip,GGH_Kawo,Northern - Kaduna,31,1000,31000,James,2025-06
+2025-06-01,PUDKIT,Lauham Rx,Northern - Kaduna,34,500,17000,James,2025-06
+2025-06-01,Zoflam,GGH_Kachia,Northern - Kaduna,30,1500,45000,James,2025-06
+2025-06-01,Dizith,Aslad Rx,Northern - Kaduna,42,2000,84000,James,2025-06
+2025-06-01,Batina Tabs,Andy Rx,Northern - Kaduna,34,3000,102000,James,2025-06
+2025-06-01,Batina Tabs,Godknows Rx,Northern - Kaduna,31,3000,93000,James,2025-06
+2025-06-02,Dizith,Andy Rx,Northern - Kaduna,39,2000,78000,James,2025-06
+2025-06-03,Batina Tabs,Andy Rx,Northern - Kaduna,12,3000,36000,James,2025-06
+2025-06-04,Batina IV,Godknows Rx,Northern - Kaduna,13,2500,32500,James,2025-06
+2025-06-04,Dizith,GGH_Zaria,Northern - Kaduna,40,2000,80000,James,2025-06
+2025-06-04,ZOFURO,Jerusave Rx,Northern - Kaduna,33,5000,165000,James,2025-06
+2025-06-04,Batina Tabs,Padancy Rx,Northern - Kaduna,37,3000,111000,James,2025-06
+2025-06-05,Zoflam,Jerusave Rx,Northern - Kaduna,28,1500,42000,James,2025-06
+2025-06-06,Zoflam,GGH_Kachia,Northern - Kaduna,38,1500,57000,James,2025-06
+2025-06-06,PUDKIT,GGH_Kawo,Northern - Kaduna,11,500,5500,James,2025-06
+2025-06-07,Batina IV,Andy Rx,Northern - Kaduna,40,2500,100000,James,2025-06
+2025-06-07,Batina IV,GGH_Kachia,Northern - Kaduna,16,2500,40000,James,2025-06
+2025-06-07,ZOFURO,Vicnam Rx,Northern - Kaduna,6,5000,30000,James,2025-06
+2025-06-08,Batina Tabs,GGH_Mando,Northern - Kaduna,24,3000,72000,James,2025-06
+2025-06-08,PUDKIT,Godknows Rx,Northern - Kaduna,48,500,24000,James,2025-06
+2025-06-09,Dizith,GGH_Kafachan,Northern - Kaduna,19,2000,38000,James,2025-06
+2025-06-09,Dizith,Oxford_Hosp,Northern - Kaduna,7,2000,14000,James,2025-06
+2025-06-10,PUDKIT,Andy Rx,Northern - Kaduna,38,500,19000,James,2025-06
+2025-06-10,Batina Tabs,GGH_Sabo,Northern - Kaduna,19,3000,57000,James,2025-06
+2025-06-10,Batina Tabs,GGH_Kachia,Northern - Kaduna,10,3000,30000,James,2025-06
+2025-06-10,Dizith,Lauham Rx,Northern - Kaduna,37,2000,74000,James,2025-06
+2025-06-10,PUDKIT,GGH_Mando,Northern - Kaduna,40,500,20000,James,2025-06
+2025-06-10,Batina Tabs,GGH_Kawo,Northern - Kaduna,21,3000,63000,James,2025-06
+2025-06-11,Batina Tabs,Retnal Rx,Northern - Kaduna,29,3000,87000,James,2025-06
+2025-06-11,Batina IV,Metro Rx,Northern - Kaduna,37,2500,92500,James,2025-06
+2025-06-11,Zocip,Vicnam Rx,Northern - Kaduna,15,1000,15000,James,2025-06
+2025-06-11,Zocip,Padancy Rx,Northern - Kaduna,48,1000,48000,James,2025-06
+2025-06-11,ZOFURO,Padancy Rx,Northern - Kaduna,31,5000,155000,James,2025-06
+2025-06-11,PUDKIT,GGH_Kakuri,Northern - Kaduna,25,500,12500,James,2025-06
+2025-06-12,Zoflam,Retnal Rx,Northern - Kaduna,35,1500,52500,James,2025-06
+2025-06-12,PUDKIT,GGH_Kawo,Northern - Kaduna,20,500,10000,James,2025-06
+2025-06-13,Zocip,Aslad Rx,Northern - Kaduna,8,1000,8000,James,2025-06
+2025-06-14,Batina Tabs,Oxford_Hosp,Northern - Kaduna,23,3000,69000,James,2025-06
+2025-06-14,Zoflam,Harmony_Hosp,Northern - Kaduna,6,1500,9000,James,2025-06
+2025-06-14,PUDKIT,Andy Rx,Northern - Kaduna,48,500,24000,James,2025-06
+2025-06-15,PUDKIT,GGH_Kachia,Northern - Kaduna,27,500,13500,James,2025-06
+2025-06-15,Batina Tabs,Jerusave Rx,Northern - Kaduna,21,3000,63000,James,2025-06
+2025-06-15,Batina Tabs,Godknows Rx,Northern - Kaduna,31,3000,93000,James,2025-06
+2025-06-15,Zoflam,Vicnam Rx,Northern - Kaduna,10,1500,15000,James,2025-06
+2025-06-15,Dizith,GGH_Kafachan,Northern - Kaduna,38,2000,76000,James,2025-06
+2025-06-16,Zoflam,Padancy Rx,Northern - Kaduna,44,1500,66000,James,2025-06
+2025-06-17,Zoflam,St_Gerald_Hosp,Northern - Kaduna,27,1500,40500,James,2025-06
+2025-06-17,Zocip,Speak Rx,Northern - Kaduna,19,1000,19000,James,2025-06
+2025-06-17,Dizith,Aslad Rx,Northern - Kaduna,8,2000,16000,James,2025-06
+2025-06-18,Dizith,Speak Rx,Northern - Kaduna,32,2000,64000,James,2025-06
+2025-06-18,Zoflam,Retnal Rx,Northern - Kaduna,5,1500,7500,James,2025-06
+2025-06-19,Batina Tabs,Vicnam Rx,Northern - Kaduna,17,3000,51000,James,2025-06
+2025-06-19,ZOFURO,St_Gerald_Hosp,Northern - Kaduna,27,5000,135000,James,2025-06
+2025-06-19,Batina Tabs,GGH_Zaria,Northern - Kaduna,43,3000,129000,James,2025-06
+2025-06-19,Batina Tabs,Harmony_Hosp,Northern - Kaduna,22,3000,66000,James,2025-06
+2025-06-19,Dizith,Aslad Rx,Northern - Kaduna,42,2000,84000,James,2025-06
+2025-06-20,Zoflam,GGH_Kawo,Northern - Kaduna,34,1500,51000,James,2025-06
+2025-06-20,ZOFURO,Andy Rx,Northern - Kaduna,34,5000,170000,James,2025-06
+2025-06-20,ZOFURO,Godknows Rx,Northern - Kaduna,13,5000,65000,James,2025-06
+2025-06-21,Zocip,Lauham Rx,Northern - Kaduna,16,1000,16000,James,2025-06
+2025-06-21,Batina IV,Lauham Rx,Northern - Kaduna,50,2500,125000,James,2025-06
+2025-06-21,Dizith,GGH_Zaria,Northern - Kaduna,9,2000,18000,James,2025-06
+2025-06-21,Batina Tabs,Padancy Rx,Northern - Kaduna,8,3000,24000,James,2025-06
+2025-06-21,Zoflam,Retnal Rx,Northern - Kaduna,34,1500,51000,James,2025-06
+2025-06-21,Dizith,GGH_Kafachan,Northern - Kaduna,43,2000,86000,James,2025-06
+2025-06-21,Batina IV,GGH_Kakuri,Northern - Kaduna,16,2500,40000,James,2025-06
+2025-06-21,Zoflam,Oxford_Hosp,Northern - Kaduna,42,1500,63000,James,2025-06
+2025-06-22,Batina IV,Harmony_Hosp,Northern - Kaduna,48,2500,120000,James,2025-06
+2025-06-22,ZOFURO,GGH_Kafachan,Northern - Kaduna,20,5000,100000,James,2025-06
+2025-06-22,Batina IV,Oxford_Hosp,Northern - Kaduna,29,2500,72500,James,2025-06
+2025-06-22,Zoflam,Oxford_Hosp,Northern - Kaduna,47,1500,70500,James,2025-06
+2025-06-24,Batina Tabs,Aslad Rx,Northern - Kaduna,6,3000,18000,James,2025-06
+2025-06-25,Zoflam,Padancy Rx,Northern - Kaduna,26,1500,39000,James,2025-06
+2025-06-25,Batina IV,GGH_Kakuri,Northern - Kaduna,42,2500,105000,James,2025-06
+2025-06-26,PUDKIT,Metro Rx,Northern - Kaduna,47,500,23500,James,2025-06
+2025-06-26,Dizith,Godknows Rx,Northern - Kaduna,40,2000,80000,James,2025-06
+2025-06-27,PUDKIT,GGH_Sabo,Northern - Kaduna,34,500,17000,James,2025-06
+2025-06-27,Zocip,St_Gerald_Hosp,Northern - Kaduna,50,1000,50000,James,2025-06
+2025-06-27,Zocip,GGH_Kawo,Northern - Kaduna,12,1000,12000,James,2025-06
+2025-06-27,PUDKIT,St_Gerald_Hosp,Northern - Kaduna,25,500,12500,James,2025-06
+2025-06-27,Batina Tabs,Padancy Rx,Northern - Kaduna,32,3000,96000,James,2025-06
+2025-06-27,ZOFURO,Jerusave Rx,Northern - Kaduna,37,5000,185000,James,2025-06
+2025-06-27,Dizith,Padancy Rx,Northern - Kaduna,30,2000,60000,James,2025-06
+2025-06-27,Zocip,Lauham Rx,Northern - Kaduna,47,1000,47000,James,2025-06
+2025-06-27,Zocip,Harmony_Hosp,Northern - Kaduna,8,1000,8000,James,2025-06
+2025-06-28,Zocip,Speak Rx,Northern - Kaduna,32,1000,32000,James,2025-06
+2025-06-28,ZOFURO,GGH_Kafachan,Northern - Kaduna,14,5000,70000,James,2025-06
+2025-06-28,ZOFURO,GGH_Kafachan,Northern - Kaduna,15,5000,75000,James,2025-06
+2025-06-28,PUDKIT,Speak Rx,Northern - Kaduna,32,500,16000,James,2025-06
+2025-06-28,PUDKIT,Godknows Rx,Northern - Kaduna,18,500,9000,James,2025-06
+2025-06-28,Batina Tabs,Retnal Rx,Northern - Kaduna,43,3000,129000,James,2025-06
+2025-06-29,Batina Tabs,Jerusave Rx,Northern - Kaduna,37,3000,111000,James,2025-06
+2025-06-29,Zocip,Oxford_Hosp,Northern - Kaduna,36,1000,36000,James,2025-06
+2025-06-29,PUDKIT,GGH_Kafachan,Northern - Kaduna,46,500,23000,James,2025-06
+2025-06-30,Zocip,Retnal Rx,Northern - Kaduna,17,1000,17000,James,2025-06
+2025-06-30,ZOFURO,GGH_Sabo,Northern - Kaduna,5,5000,25000,James,2025-06
